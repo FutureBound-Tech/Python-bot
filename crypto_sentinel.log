@@ -1,0 +1,116 @@
+2026-04-06 16:08:22,211 | INFO | Starting background sentinel for: Bitcoin, Ethereum, Solana, Usdc, Dogecoin, Monero
+2026-04-06 16:09:31,142 | INFO | Bitcoin: $69,894.00 | RSI: 48.11
+2026-04-06 16:09:33,571 | INFO | Ethereum: $2,155.93 | RSI: 50.00
+2026-04-06 16:10:24,651 | INFO | Stopping background sentinel...
+2026-04-06 16:11:02,557 | INFO | Starting background sentinel for: Bitcoin, Ethereum, Tether, Binancecoin, Solana, Ripple, Polkadot, Tron, Chainlink, Polygon
+2026-04-06 16:11:02,976 | INFO | Bitcoin: $69,904.00 | RSI: 51.78 (Initial Data)
+2026-04-06 16:11:05,762 | INFO | Ethereum: $2,155.47 | RSI: 37.63 (Initial Data)
+2026-04-06 16:11:08,179 | INFO | Tether: $1.00 | RSI: 50.00 (Initial Data)
+2026-04-06 16:12:10,648 | INFO | Bitcoin: $69,888.00 | RSI: 50.00
+2026-04-06 16:14:00,373 | INFO | DEMO MODE ENABLED: Engine is hyper-sensitive.
+2026-04-06 16:14:00,373 | INFO | Starting background sentinel for: Bitcoin, Ethereum, Tether, Binancecoin, Solana, Ripple
+2026-04-06 16:14:00,796 | WARNING | PRIOR WARNING: Bitcoin is OVERBOUGHT (RSI: 51.04). Downfall extremely likely.
+2026-04-06 16:14:00,825 | INFO | Bitcoin: $69,883.00 | RSI: 51.04 (Initial Data)
+2026-04-06 16:14:03,635 | WARNING | PRIOR WARNING: Ethereum is OVERBOUGHT (RSI: 41.55). Downfall extremely likely.
+2026-04-06 16:14:03,645 | INFO | Ethereum: $2,155.50 | RSI: 41.55 (Initial Data)
+2026-04-06 16:14:06,060 | WARNING | PRIOR WARNING: Tether is OVERBOUGHT (RSI: 50.00). Downfall extremely likely.
+2026-04-06 16:14:06,070 | INFO | Tether: $1.00 | RSI: 50.00 (Initial Data)
+2026-04-06 16:14:47,652 | INFO | Stopping background sentinel...
+2026-04-06 16:14:48,568 | INFO | DEMO MODE OFF: Engine using real-world thresholds.
+2026-04-06 16:14:48,568 | INFO | Starting background sentinel for: Bitcoin, Ethereum, Tether, Binancecoin, Solana, Ripple
+2026-04-06 16:14:54,272 | INFO | Stopping background sentinel...
+2026-04-06 16:15:05,889 | INFO | DEMO MODE OFF: Engine using real-world thresholds.
+2026-04-06 16:15:05,889 | INFO | Starting background sentinel for: Bitcoin
+2026-04-06 16:16:06,381 | INFO | Bitcoin: $69,877.00 | RSI: 50.39 (Initial Data)
+2026-04-06 16:17:08,829 | INFO | Bitcoin: $69,874.00 | RSI: 52.67
+2026-04-06 16:18:11,275 | INFO | Bitcoin: $69,872.00 | RSI: 45.01
+2026-04-06 16:18:12,232 | INFO | Stopping background sentinel...
+2026-04-06 16:18:22,912 | INFO | DEMO MODE ENABLED: Engine is hyper-sensitive.
+2026-04-06 16:18:22,912 | INFO | Starting background sentinel for: Solana
+2026-04-06 16:18:23,666 | WARNING | PRIOR WARNING: Solana is OVERBOUGHT (RSI: 64.76). Downfall extremely likely.
+2026-04-06 16:18:23,692 | INFO | Solana: $82.78 | RSI: 64.76 (Initial Data)
+2026-04-06 16:19:26,489 | WARNING | PRIOR WARNING: Solana is OVERBOUGHT (RSI: 64.66). Downfall extremely likely.
+2026-04-06 16:19:26,512 | ERROR | CRASH ALERT: Solana dropped 0.04% rapidly! Price: $82.75
+2026-04-06 16:20:10,948 | INFO | Stopping background sentinel...
+2026-04-06 16:20:13,390 | INFO | DEMO MODE OFF: Engine using real-world thresholds.
+2026-04-06 16:20:13,391 | INFO | Starting background sentinel for: Solana
+2026-04-06 16:20:14,129 | INFO | Solana: $82.75 | RSI: 64.32 (Initial Data)
+2026-04-06 16:21:16,927 | INFO | Solana: $82.75 | RSI: 66.18
+2026-04-06 16:22:19,691 | INFO | Solana: $82.74 | RSI: 62.47
+2026-04-06 16:23:22,496 | INFO | Solana: $82.70 | RSI: 58.75
+2026-04-06 16:24:25,254 | INFO | Solana: $82.67 | RSI: 57.12
+2026-04-06 16:25:28,076 | INFO | Solana: $82.67 | RSI: 55.55
+2026-04-06 16:26:30,834 | INFO | Solana: $82.64 | RSI: 52.17
+2026-04-06 16:26:33,457 | INFO | Stopping background sentinel...
+2026-04-06 16:26:51,246 | INFO | DEMO MODE OFF: Engine using real-world thresholds (15s).
+2026-04-06 16:26:51,247 | INFO | Starting background sentinel for: Solana
+2026-04-06 16:26:51,723 | INFO | Solana: $82.62 | RSI: 52.17 (Initial Data)
+2026-04-06 16:27:09,161 | INFO | Solana: $82.62 | RSI: 52.17
+2026-04-06 16:27:26,322 | INFO | Solana: $82.62 | RSI: 50.00
+2026-04-06 16:29:14,700 | INFO | Solana: $82.60 | RSI: 57.03
+2026-04-06 16:29:31,865 | INFO | Solana: $82.60 | RSI: 57.03
+2026-04-06 16:29:49,299 | INFO | Solana: $82.60 | RSI: 50.00
+2026-04-06 16:31:37,617 | INFO | Solana: $82.61 | RSI: 60.02
+2026-04-06 16:31:55,461 | INFO | Solana: $82.62 | RSI: 60.03
+2026-04-06 16:32:12,631 | INFO | Solana: $82.62 | RSI: 60.03
+2026-04-06 16:32:29,781 | INFO | Solana: $82.62 | RSI: 50.00
+2026-04-06 16:34:33,164 | INFO | Solana: $82.60 | RSI: 57.00
+2026-04-06 16:34:50,642 | INFO | Solana: $82.59 | RSI: 57.00
+2026-04-06 16:35:08,164 | INFO | Solana: $82.59 | RSI: 56.52
+2026-04-06 16:35:25,320 | INFO | Solana: $82.59 | RSI: 50.00
+2026-04-06 16:36:58,778 | INFO | Solana: $82.58 | RSI: 58.46
+2026-04-06 16:37:16,265 | INFO | Solana: $82.58 | RSI: 57.20
+2026-04-06 16:37:33,434 | INFO | Solana: $82.58 | RSI: 57.20
+2026-04-06 16:37:50,895 | INFO | Solana: $82.57 | RSI: 50.00
+2026-04-06 16:39:39,099 | INFO | Solana: $82.56 | RSI: 56.53
+2026-04-06 16:39:56,784 | INFO | Stopping background sentinel...
+2026-04-06 16:39:56,865 | INFO | Solana: $82.56 | RSI: 56.53
+2026-04-06 16:39:58,486 | INFO | DEMO MODE ENABLED: Engine is hyper-sensitive & ultra-fast (5s).
+2026-04-06 16:39:58,486 | INFO | Starting background sentinel for: Solana
+2026-04-06 16:39:58,639 | WARNING | PRIOR WARNING: Solana is OVERBOUGHT (RSI: 50.00). Downfall extremely likely.
+2026-04-06 16:39:58,696 | INFO | Solana: $82.56 | RSI: 50.00 (Initial Data)
+2026-04-06 16:41:07,464 | WARNING | PRIOR WARNING: Solana is OVERBOUGHT (RSI: 50.25). Downfall extremely likely.
+2026-04-06 16:41:07,491 | INFO | Solana: $82.56 | RSI: 50.25
+2026-04-06 16:41:10,077 | WARNING | PRIOR WARNING: Solana is OVERBOUGHT (RSI: 50.25). Downfall extremely likely.
+2026-04-06 16:41:10,092 | INFO | Solana: $82.56 | RSI: 50.25
+2026-04-06 16:41:14,650 | WARNING | PRIOR WARNING: Solana is OVERBOUGHT (RSI: 50.00). Downfall extremely likely.
+2026-04-06 16:41:14,676 | INFO | Solana: $82.56 | RSI: 50.00
+2026-04-06 16:42:18,851 | WARNING | PRIOR WARNING: Solana is OVERBOUGHT (RSI: 47.78). Downfall extremely likely.
+2026-04-06 16:42:18,882 | ERROR | CRASH ALERT: Solana dropped 0.04% rapidly! Price: $82.53
+2026-04-06 16:43:27,658 | WARNING | PRIOR WARNING: Solana is OVERBOUGHT (RSI: 46.02). Downfall extremely likely.
+2026-04-06 16:43:27,692 | ERROR | CRASH ALERT: Solana dropped 0.01% rapidly! Price: $82.52
+2026-04-06 16:43:28,919 | WARNING | PRIOR WARNING: Solana is OVERBOUGHT (RSI: 46.02). Downfall extremely likely.
+2026-04-06 16:43:28,939 | ERROR | CRASH ALERT: Solana dropped 0.05% rapidly! Price: $82.52
+2026-04-06 16:43:34,868 | WARNING | PRIOR WARNING: Solana is OVERBOUGHT (RSI: 50.00). Downfall extremely likely.
+2026-04-06 16:43:34,888 | INFO | Solana: $82.52 | RSI: 50.00
+2026-04-06 16:44:37,733 | WARNING | PRIOR WARNING: Solana is OVERBOUGHT (RSI: 43.20). Downfall extremely likely.
+2026-04-06 16:44:37,766 | ERROR | CRASH ALERT: Solana dropped 0.02% rapidly! Price: $82.50
+2026-04-06 16:44:38,032 | WARNING | PRIOR WARNING: Solana is OVERBOUGHT (RSI: 43.20). Downfall extremely likely.
+2026-04-06 16:44:38,053 | ERROR | CRASH ALERT: Solana dropped 0.02% rapidly! Price: $82.50
+2026-04-06 16:45:00,983 | INFO | Stopping background sentinel...
+2026-04-06 16:45:03,550 | INFO | DEMO MODE OFF: Engine using real-world thresholds (15s).
+2026-04-06 16:45:03,550 | INFO | Starting background sentinel for: Solana
+2026-04-06 16:45:49,582 | INFO | Solana: $82.46 | RSI: 42.91 (Initial Data)
+2026-04-06 16:46:07,115 | INFO | Solana: $82.46 | RSI: 42.86
+2026-04-06 16:46:24,256 | INFO | Solana: $82.46 | RSI: 42.86
+2026-04-06 16:46:41,427 | INFO | Solana: $82.46 | RSI: 50.00
+2026-04-06 16:47:59,683 | INFO | Solana: $82.46 | RSI: 35.50
+2026-04-06 16:48:17,256 | INFO | Solana: $82.46 | RSI: 35.59
+2026-04-06 16:48:34,429 | INFO | Solana: $82.46 | RSI: 35.59
+2026-04-06 16:48:51,891 | INFO | Solana: $82.46 | RSI: 50.00
+2026-04-06 16:50:40,785 | INFO | Solana: $82.46 | RSI: 35.71
+2026-04-06 16:50:58,247 | INFO | Solana: $82.46 | RSI: 35.71
+2026-04-06 16:51:15,750 | INFO | Solana: $82.46 | RSI: 35.81
+2026-04-06 16:51:32,901 | INFO | Solana: $82.46 | RSI: 35.81
+2026-04-06 16:51:50,366 | INFO | Solana: $82.46 | RSI: 50.00
+2026-04-06 16:53:38,680 | INFO | Solana: $82.46 | RSI: 34.85
+2026-04-06 16:53:56,414 | INFO | Solana: $82.47 | RSI: 35.36
+2026-04-06 16:54:13,574 | INFO | Solana: $82.47 | RSI: 35.36
+2026-04-06 16:54:30,715 | INFO | Solana: $82.47 | RSI: 50.00
+2026-04-06 16:56:18,963 | INFO | Solana: $82.49 | RSI: 37.82
+2026-04-06 16:56:36,467 | INFO | Solana: $82.49 | RSI: 37.96
+2026-04-06 16:56:54,550 | INFO | Solana: $82.49 | RSI: 50.00
+2026-04-06 16:58:57,955 | INFO | Solana: $82.49 | RSI: 37.93
+2026-04-06 16:59:15,126 | INFO | Solana: $82.49 | RSI: 37.93
+2026-04-06 16:59:32,594 | INFO | Solana: $82.49 | RSI: 38.09
+2026-04-06 16:59:50,049 | INFO | Solana: $82.49 | RSI: 50.00
